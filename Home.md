@@ -6,7 +6,7 @@
 |1.0     |23/10/2025 | Davi Almeida Santos |
 
  objetivo :
- ### ## * Essa atividade tem como objetivo aumentar a visibilidade na área comercial, como exemplo no linkendin, alavancando o conhecimento que as pessoas vão possuir sobre meus projetos, e como meta aumentar minha visibilidade em 1 mês no site;
+ * Essa atividade tem como objetivo aumentar a visibilidade na área comercial, como exemplo no linkendin, alavancando o conhecimento que as pessoas vão possuir sobre meus projetos, e como meta aumentar minha visibilidade em 1 mês no site;
 
 
  Justificativa do projeto : 
