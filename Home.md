@@ -45,7 +45,7 @@ impacto : Se a hospedagem falhar, o portfólio estará inacessível, impactando 
 
 ## Fluxo de Caixa do Projeto :
 * O Portifólio terá uma renda de 1500 para sua produção;
-e a hora do progrmador junior vai ser 16 R$ ; 
+e a hora do progrmador junior vai ser 16 R$ por hora ; 
 
 
 
