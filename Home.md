@@ -1,4 +1,4 @@
-Portifólio Davi de Almeida Santos -- projetos
+# Portifólio Davi de Almeida Santos -- projetos
 
 ## controle de versões 
 | Versão | Data      | Autor               | 
@@ -6,11 +6,11 @@ Portifólio Davi de Almeida Santos -- projetos
 |1.0     |23/10/2025 | Davi Almeida Santos |
 
 
-# objetivo :
+# # objetivo :
  * Essa atividade tem  como objetivo aumentar a visibilidade na área comercial, como exemplo no linkendin;
 
 
-Justificativa do projeto : O projeto deverá ser realizado com o objetivo de informar as pessoas de forma criativa sobre o trabalho do cliente(eu). Mostrando detalhes dos projetos e experiências ;
+# Justificativa do projeto : O projeto deverá ser realizado com o objetivo de informar as pessoas de forma criativa sobre o trabalho do cliente(eu). Mostrando detalhes dos projetos e experiências ;
  
 ## Descrição de projetos e requisitos: O portifólio deve ser criado de forma coerente, com funcionalidades acessíveis para todos, além de não ter bugs e concluir com seu objetivo da divulgação do cliente. O projeto terá um header com        
 informações básicas 3 paginas e com mais informações do projeto e o footer contendo o contatos do cliente;
