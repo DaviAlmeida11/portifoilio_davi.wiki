@@ -34,10 +34,10 @@ impacto : Se a hospedagem falhar, o portfólio estará inacessível, impactando 
 ## Entregáveis
 * o portifólio deverá ser realizado em um dia e entregue junto com a TAP e outros requisitos;
 
-## Marcos
-Marcos : final do header Previsão : 23/10/2025
-         final do main   Previsão : 23/10/2025
-         final do footer Previsão : 23/10/2025
+| Marcos | Previsão |
+| final do header | 23/10/2025 |
+| final do main   | 23/10/2025 |
+|final do footer  | 23/10/2025 |
 
 ## Riscos : 
 * O Site não deve possuir bugs e erros de escrita;
