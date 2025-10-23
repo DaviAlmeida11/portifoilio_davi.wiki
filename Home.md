@@ -35,6 +35,7 @@ impacto : Se a hospedagem falhar, o portfólio estará inacessível, impactando 
 * o portifólio deverá ser realizado em um dia e entregue junto com a TAP e outros requisitos;
 
 | Marcos | Previsão |
+|-----   |----      |           
 | final do header | 23/10/2025 |
 | final do main   | 23/10/2025 |
 |final do footer  | 23/10/2025 |
