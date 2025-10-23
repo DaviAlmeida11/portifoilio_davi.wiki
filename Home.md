@@ -1,10 +1,9 @@
 Portifólio Davi de Almeida Santos -- projetos
 
 ## controle de versões 
-versão: 1.0
-Data: 23/10/2025
-Criador : Davi de Almeia Santos 
-
+| Versão | Data      | Autor               | 
+|-----   |----       |----                 |
+|1.0     |23/10/2025 | Davi Almeida Santos |
 
 
 # objetivo :
