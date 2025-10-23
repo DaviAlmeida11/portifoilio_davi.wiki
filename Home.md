@@ -15,9 +15,9 @@ realizado na instituição SENAI de Jandira;
 Justificativa do projeto : Critérios de Sucesso Métricas de Sucesso (Foco em Engajamento e Conquistas);
 
 
-## Descrição de projetos e requisitos: O portifólio deve ser criado de forma consente, com funcionalidades acessíveis para todos, além de não ter bugs e concluir com seu objetivo da divulgação do projeto,
-O projeto terá um header com informações básicas 
-3 paginas e com mais informações do projeto e o footer;
+## Descrição de projetos e requisitos: O portifólio deve ser criado de forma consente, com funcionalidades acessíveis para todos, além de não ter bugs e concluir com seu objetivo da divulgação do projeto O projeto terá um header com        
+informações básicas 3 paginas e com mais informações do projeto e o footer;
+
 
 
 ## Equipe do projeto: 
@@ -45,6 +45,7 @@ Marcos : final do header Previsão : 23/10/2025
 
 ## Fluxo de Caixa do Projeto :
 * O Portifólio terá uma renda de 1500 para sua produção;
+e a hora do progrmador junior vai ser 16 R$ ; 
 
 
 
