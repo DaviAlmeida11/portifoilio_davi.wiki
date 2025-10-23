@@ -7,27 +7,31 @@ Portifólio Davi de Almeida Santos -- projetos
 
 
 # objetivo :
- * Essa atividade tem  como objetivo o aprendizado da realização de um portifólio, 
-realizado na instituição SENAI de Jandira;
+ * Essa atividade tem  como objetivo aumentar a visibilidade na área comercial, como exemplo no linkendin;
 
 
-Justificativa do projeto : Critérios de Sucesso Métricas de Sucesso (Foco em Engajamento e Conquistas);
-
-
-## Descrição de projetos e requisitos: O portifólio deve ser criado de forma consente, com funcionalidades acessíveis para todos, além de não ter bugs e concluir com seu objetivo da divulgação do projeto O projeto terá um header com        
-informações básicas 3 paginas e com mais informações do projeto e o footer;
+Justificativa do projeto : O projeto deverá ser realizado com o objetivo de informar as pessoas de forma criativa sobre o trabalho do cliente(eu). Mostrando detalhes dos projetos e experiências ;
+ 
+## Descrição de projetos e requisitos: O portifólio deve ser criado de forma coerente, com funcionalidades acessíveis para todos, além de não ter bugs e concluir com seu objetivo da divulgação do cliente. O projeto terá um header com        
+informações básicas 3 paginas e com mais informações do projeto e o footer contendo o contatos do cliente;
 
 
 
 ## Equipe do projeto: 
-* Full Steak: Davi de Almeida Santos ;
+* Full Stek: Davi de Almeida Santos ;
 
 
 ## Patrocinador: Yuri Silva Komuta;
 
 
-## Premissas e Restrições : Premissa 
-* Tecnologia O serviço de hospedagem web (hosting) escolhido (ex: Vercel, HostGator) estará disponível $99,9% do tempo;
+## Premissas e Restrições : 
+Premissas: O site deverá seguir as linguagens HTML, e CSS;
+* Deverá ficar locado em um servidor localweeb 99 % do tempo;
+
+
+## Restrições : 
+Deverá ser entregue de acordo com o prazo adequado;
+
 
 impacto : Se a hospedagem falhar, o portfólio estará inacessível, impactando a visibilidade e os objetivos mensuráveis;
 
@@ -36,9 +40,9 @@ impacto : Se a hospedagem falhar, o portfólio estará inacessível, impactando 
 
 | Marcos | Previsão |
 |-----   |----      |           
-| final do header | 23/10/2025 |
+| final do header | 20/10/2025 |
 | final do main   | 23/10/2025 |
-|final do footer  | 23/10/2025 |
+|final do footer  | 25/10/2025 |
 
 ## Riscos : 
 * O Site não deve possuir bugs e erros de escrita;
