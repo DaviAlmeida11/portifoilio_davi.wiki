@@ -7,7 +7,7 @@
 
 
 # # objetivo :
- ### ## * Essa atividade tem  como objetivo aumentar a visibilidade na área comercial, como exemplo no linkendin;
+ ### ## * Essa atividade tem  como objetivo aumentar a visibilidade na área comercial, como exemplo no linkendin, alavancando o conhecimento que as pessoas vão possuir sobre meus projetos ;
 
 
 # # Justificativa do projeto : 
